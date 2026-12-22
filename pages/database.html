@@ -1198,7 +1198,7 @@ body.uploading .confirm-modal { pointer-events: auto !important; }
                 </div>
                 <div id="s2PhotoContent" style="display:none;">
                   <!-- Input file tersembunyi -->
-                  <input type="file" id="foto" accept="image/*" required style="display:none;">
+                  <input type="file" id="foto" accept="image/*" style="display:none;">
 
                   <!-- State: belum ada foto -->
                   <div id="s2PhotoNoFoto" style="display:none;text-align:center;">
@@ -3079,7 +3079,6 @@ function resetFormToNew() {
   document.getElementById('kabkota').disabled = true;
   document.getElementById('kecamatan').disabled = true;
   document.getElementById('kelurahan').disabled = true;
-  document.getElementById('foto').required = true;
 }
 
 function addNewPersonil() {
@@ -3104,7 +3103,6 @@ function addNewPersonil() {
   document.getElementById('kabkota').disabled = true;
   document.getElementById('kecamatan').disabled = true;
   document.getElementById('kelurahan').disabled = true;
-  document.getElementById('foto').required = true;
   showAlert('✏️ Siap menambahkan personil baru! Silakan isi form.', 'warning');
 }
 
@@ -3416,7 +3414,6 @@ async function submitData(isUpdate = false, isPindahUnit = false) {
       document.getElementById('s2MainContent').style.display = 'none';
       hidePhotoPanel();
       document.getElementById('foto').value = '';
-      document.getElementById('foto').required = true;
       // Reset trigger labels
       document.getElementById('unitTriggerLabel').textContent = '🏢 Pilih Unit Kerja';
       document.getElementById('unitTrigger').classList.remove('selected');
